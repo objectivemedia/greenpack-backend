@@ -2,6 +2,9 @@
 Greenpack Pro — FastAPI Application Entry Point
 Starts the complete backend API server.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import asyncio
 import logging
 import sys
